@@ -1,0 +1,172 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:28:21,874 [    INFO] Validating 140 files
+2026-12-13 06:28:37,498 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:28:38,075 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:28:58,877 [    INFO] [1/140] sub-749014/sub-749014_ses-multiplane-ophys-749014-2024-12-16-09-20-06.nwb: OK
+2026-12-13 06:29:00,545 [    INFO] [2/140] sub-749014/sub-749014_ses-multiplane-ophys-749014-2024-12-11-09-57-41.nwb: OK
+2026-12-13 06:29:01,651 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:03,671 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:04,506 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:04,784 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:05,252 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:05,404 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:29:33,282 [    INFO] [3/140] sub-749014/sub-749014_ses-multiplane-ophys-749014-2024-12-20-09-46-02_ophys.nwb: 8 issues
+2026-12-13 06:29:38,216 [    INFO] [4/140] sub-749014/sub-749014_ses-multiplane-ophys-749014-2025-01-06-09-12-18_ophys.nwb: 8 issues
+2026-12-13 06:29:39,323 [    INFO] [5/140] sub-749014/sub-749014_ses-multiplane-ophys-749014-2025-01-16-11-42-43_ophys.nwb: 8 issues
+2026-12-13 06:29:39,611 [    INFO] [6/140] sub-749014/sub-749014_ses-multiplane-ophys-749014-2024-12-18-09-44-26_ophys.nwb: 8 issues
+2026-12-13 06:29:40,033 [    INFO] [7/140] sub-749014/sub-749014_ses-multiplane-ophys-749014-2025-01-10-09-34-29_ophys.nwb: 8 issues
+2026-12-13 06:29:42,743 [    INFO] [8/140] sub-749014/sub-749014_ses-multiplane-ophys-749014-2025-01-15-09-27-41_ophys.nwb: 8 issues
+2026-12-13 06:29:48,484 [    INFO] [9/140] sub-749014/sub-749014_ses-multiplane-ophys-749014-2025-01-08-09-34-03_ophys.nwb: 8 issues
+2026-12-13 06:29:58,708 [    INFO] [10/140] sub-762551/sub-762551_ses-multiplane-ophys-762551-2025-01-28-11-31-36_ophys.nwb: 8 issues
+2026-12-13 06:30:00,075 [    INFO] [11/140] sub-762551/sub-762551_ses-multiplane-ophys-762551-2025-01-21-12-04-09_ophys.nwb: 8 issues
+2026-12-13 06:30:03,272 [    INFO] [12/140] sub-762551/sub-762551_ses-multiplane-ophys-762551-2025-01-29-09-46-34_ophys.nwb: 8 issues
+2026-12-13 06:30:03,751 [    INFO] [13/140] sub-762551/sub-762551_ses-multiplane-ophys-762551-2025-01-24-14-19-46_ophys.nwb: 8 issues
+2026-12-13 06:30:03,820 [    INFO] [14/140] sub-762551/sub-762551_ses-multiplane-ophys-762551-2025-01-27-10-07-52_ophys.nwb: 8 issues
+2026-12-13 06:30:03,820 [    INFO] [15/140] sub-762551/sub-762551_ses-multiplane-ophys-762551-2025-01-23-15-07-09_ophys.nwb: 8 issues
+2026-12-13 06:30:08,414 [    INFO] [16/140] sub-762551/sub-762551_ses-multiplane-ophys-762551-2025-01-16-14-30-36_ophys.nwb: 8 issues
+2026-12-13 06:30:19,286 [    INFO] [17/140] sub-762551/sub-762551_ses-multiplane-ophys-762551-2025-01-30-11-23-54_ophys.nwb: 8 issues
+2026-12-13 06:30:21,174 [    INFO] [18/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-04-03-13-45-19_ophys.nwb: 8 issues
+2026-12-13 06:30:39,983 [    INFO] [19/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-03-25-11-54-09_ophys.nwb: 8 issues
+2026-12-13 06:30:40,345 [    INFO] [20/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-03-21-14-14-24_ophys.nwb: 8 issues
+2026-12-13 06:30:40,770 [    INFO] [21/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-04-07-14-19-43_ophys.nwb: 8 issues
+2026-12-13 06:30:41,482 [    INFO] [22/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-03-28-13-05-27_ophys.nwb: 8 issues
+2026-12-13 06:30:41,950 [    INFO] [23/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-04-02-15-30-42_ophys.nwb: 8 issues
+2026-12-13 06:30:42,352 [    INFO] [24/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-04-01-11-55-39_ophys.nwb: 8 issues
+2026-12-13 06:30:42,436 [    INFO] [25/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-03-31-10-28-55_ophys.nwb: 8 issues
+2026-12-13 06:30:43,100 [    INFO] [26/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-03-26-14-58-49_ophys.nwb: 8 issues
+2026-12-13 06:31:03,239 [    INFO] [27/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-03-20-14-10-25_ophys.nwb: 8 issues
+2026-12-13 06:31:04,756 [    INFO] [28/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-03-27-13-35-10_ophys.nwb: 8 issues
+2026-12-13 06:31:04,862 [    INFO] [29/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-03-19-14-16-39_ophys.nwb: 8 issues
+2026-12-13 06:31:05,181 [    INFO] [30/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-03-24-09-30-16_ophys.nwb: 8 issues
+2026-12-13 06:31:48,484 [    INFO] [31/140] sub-741824/sub-741824_ses-multiplane-ophys-741824-2024-11-18-14-22-20_ophys.nwb: 8 issues
+2026-12-13 06:31:50,246 [    INFO] [32/140] sub-770196/sub-770196_ses-multiplane-ophys-770196-2025-04-04-14-45-11_ophys.nwb: 8 issues
+2026-12-13 06:31:50,531 [    INFO] [33/140] sub-741824/sub-741824_ses-multiplane-ophys-741824-2024-10-23-15-06-03_ophys.nwb: 8 issues
+2026-12-13 06:31:50,975 [    INFO] [34/140] sub-741824/sub-741824_ses-multiplane-ophys-741824-2024-10-21-13-29-58_ophys.nwb: 8 issues
+2026-12-13 06:32:06,357 [    INFO] [35/140] sub-741824/sub-741824_ses-multiplane-ophys-741824-2024-10-31-15-45-01_ophys.nwb: 8 issues
+2026-12-13 06:32:09,523 [    INFO] [36/140] sub-741824/sub-741824_ses-multiplane-ophys-741824-2024-11-08-12-09-18_ophys.nwb: 8 issues
+2026-12-13 06:32:13,227 [    INFO] [37/140] sub-741824/sub-741824_ses-multiplane-ophys-741824-2024-11-12-12-05-38_ophys.nwb: 8 issues
+2026-12-13 06:32:14,476 [    INFO] [38/140] sub-741824/sub-741824_ses-multiplane-ophys-741824-2024-10-29-12-08-55_ophys.nwb: 8 issues
+2026-12-13 06:32:17,241 [    INFO] [39/140] sub-770966/sub-770966_ses-multiplane-ophys-770966-2025-05-15-15-28-21_ophys.nwb: 8 issues
+2026-12-13 06:32:32,711 [    INFO] [40/140] sub-770966/sub-770966_ses-multiplane-ophys-770966-2025-05-02-14-15-23_ophys.nwb: 8 issues
+2026-12-13 06:32:35,638 [    INFO] [41/140] sub-770966/sub-770966_ses-multiplane-ophys-770966-2025-05-06-15-46-31_ophys.nwb: 8 issues
+2026-12-13 06:32:37,910 [    INFO] [42/140] sub-770966/sub-770966_ses-multiplane-ophys-770966-2025-05-05-09-42-51_ophys.nwb: 8 issues
+2026-12-13 06:32:48,979 [    INFO] [43/140] sub-770966/sub-770966_ses-multiplane-ophys-770966-2025-05-16-14-10-20_ophys.nwb: 8 issues
+2026-12-13 06:32:53,354 [    INFO] [44/140] sub-741824/sub-741824_ses-multiplane-ophys-741824-2024-11-04-15-17-15_ophys.nwb: 8 issues
+2026-12-13 06:32:54,703 [    INFO] [45/140] sub-741824/sub-741824_ses-multiplane-ophys-741824-2024-11-06-14-28-22_ophys.nwb: 8 issues
+2026-12-13 06:32:54,964 [    INFO] [46/140] sub-770966/sub-770966_ses-multiplane-ophys-770966-2025-05-19-09-51-20_ophys.nwb: 8 issues
+2026-12-13 06:33:11,261 [    INFO] [47/140] sub-770966/sub-770966_ses-multiplane-ophys-770966-2025-05-14-12-14-46_ophys.nwb: 8 issues
+2026-12-13 06:33:15,817 [    INFO] [48/140] sub-770962/sub-770962_ses-multiplane-ophys-770962-2025-02-25-12-14-00_ophys.nwb: 8 issues
+2026-12-13 06:33:16,060 [    INFO] [49/140] sub-770962/sub-770962_ses-multiplane-ophys-770962-2025-03-08-11-22-47_ophys.nwb: 8 issues
+2026-12-13 06:33:18,033 [    INFO] [50/140] sub-770966/sub-770966_ses-multiplane-ophys-770966-2025-04-30-14-46-30_ophys.nwb: 8 issues
+2026-12-13 06:33:18,735 [    INFO] [51/140] sub-770966/sub-770966_ses-multiplane-ophys-770966-2025-05-12-16-11-33_ophys.nwb: 8 issues
+2026-12-13 06:33:18,801 [    INFO] [52/140] sub-770966/sub-770966_ses-multiplane-ophys-770966-2025-05-13-16-14-42_ophys.nwb: 8 issues
+2026-12-13 06:33:18,886 [    INFO] [53/140] sub-770966/sub-770966_ses-multiplane-ophys-770966-2025-05-07-14-23-24_ophys.nwb: 8 issues
+2026-12-13 06:33:19,253 [    INFO] [54/140] sub-770966/sub-770966_ses-multiplane-ophys-770966-2025-04-29-12-40-52_ophys.nwb: 8 issues
+2026-12-13 06:33:29,400 [    INFO] [55/140] sub-770962/sub-770962_ses-multiplane-ophys-770962-2025-03-11-12-24-30_ophys.nwb: 8 issues
+2026-12-13 06:33:35,089 [    INFO] [56/140] sub-770962/sub-770962_ses-multiplane-ophys-770962-2025-03-10-09-43-52_ophys.nwb: 8 issues
+2026-12-13 06:33:39,566 [    INFO] [57/140] sub-770962/sub-770962_ses-multiplane-ophys-770962-2025-03-04-11-56-13_ophys.nwb: 8 issues
+2026-12-13 06:33:40,166 [    INFO] [58/140] sub-770962/sub-770962_ses-multiplane-ophys-770962-2025-02-26-14-54-15_ophys.nwb: 8 issues
+2026-12-13 06:33:40,171 [    INFO] [59/140] sub-770962/sub-770962_ses-multiplane-ophys-770962-2025-03-07-13-44-33_ophys.nwb: 8 issues
+2026-12-13 06:33:40,344 [    INFO] [60/140] sub-770962/sub-770962_ses-multiplane-ophys-770962-2025-03-05-14-31-14_ophys.nwb: 8 issues
+2026-12-13 06:33:48,441 [    INFO] [61/140] sub-770962/sub-770962_ses-multiplane-ophys-770962-2025-02-27-14-08-03_ophys.nwb: 8 issues
+2026-12-13 06:33:54,197 [    INFO] [62/140] sub-770962/sub-770962_ses-multiplane-ophys-770962-2025-03-06-15-04-15_ophys.nwb: 8 issues
+2026-12-13 06:33:59,142 [    INFO] [63/140] sub-770962/sub-770962_ses-multiplane-ophys-770962-2025-03-13-14-20-53_ophys.nwb: 8 issues
+2026-12-13 06:34:00,400 [    INFO] [64/140] sub-770194/sub-770194_ses-multiplane-ophys-770194-2025-04-17-14-54-46_ophys.nwb: 8 issues
+2026-12-13 06:34:02,445 [    INFO] [65/140] sub-770962/sub-770962_ses-multiplane-ophys-770962-2025-03-12-15-05-12_ophys.nwb: 8 issues
+2026-12-13 06:34:20,162 [    INFO] [66/140] sub-770194/sub-770194_ses-multiplane-ophys-770194-2025-04-09-14-05-48_ophys.nwb: 8 issues
+2026-12-13 06:34:20,430 [    INFO] [67/140] sub-770194/sub-770194_ses-multiplane-ophys-770194-2025-04-11-14-44-01_ophys.nwb: 8 issues
+2026-12-13 06:34:20,965 [    INFO] [68/140] sub-770194/sub-770194_ses-multiplane-ophys-770194-2025-04-18-14-05-33_ophys.nwb: 8 issues
+2026-12-13 06:34:21,534 [    INFO] [69/140] sub-770194/sub-770194_ses-multiplane-ophys-770194-2025-04-20-12-16-55_ophys.nwb: 8 issues
+2026-12-13 06:34:21,734 [    INFO] [70/140] sub-770194/sub-770194_ses-multiplane-ophys-770194-2025-04-14-10-07-21_ophys.nwb: 8 issues
+2026-12-13 06:34:23,543 [    INFO] [71/140] sub-770194/sub-770194_ses-multiplane-ophys-770194-2025-04-10-15-20-03_ophys.nwb: 8 issues
+2026-12-13 06:34:24,089 [    INFO] [72/140] sub-770194/sub-770194_ses-multiplane-ophys-770194-2025-04-24-15-01-54_ophys.nwb: 8 issues
+2026-12-13 06:34:42,588 [    INFO] [73/140] sub-770194/sub-770194_ses-multiplane-ophys-770194-2025-04-15-11-50-22_ophys.nwb: 8 issues
+2026-12-13 06:34:44,195 [    INFO] [74/140] sub-770194/sub-770194_ses-multiplane-ophys-770194-2025-04-08-12-30-22_ophys.nwb: 8 issues
+2026-12-13 06:34:45,538 [    INFO] [75/140] sub-770194/sub-770194_ses-multiplane-ophys-770194-2025-04-28-14-59-35_ophys.nwb: 8 issues
+2026-12-13 06:35:17,222 [    INFO] [76/140] sub-740067/sub-740067_ses-multiplane-ophys-740067-2024-09-25-09-26-11_ophys.nwb: 8 issues
+2026-12-13 06:35:24,163 [    INFO] [77/140] sub-740067/sub-740067_ses-multiplane-ophys-740067-2024-10-07-10-02-08_ophys.nwb: 8 issues
+2026-12-13 06:35:26,158 [    INFO] [78/140] sub-770194/sub-770194_ses-multiplane-ophys-770194-2025-04-25-14-09-59_ophys.nwb: 8 issues
+2026-12-13 06:35:54,149 [    INFO] [79/140] sub-740067/sub-740067_ses-multiplane-ophys-740067-2024-09-27-09-13-52_ophys.nwb: 8 issues
+2026-12-13 06:35:55,470 [    INFO] [80/140] sub-740067/sub-740067_ses-multiplane-ophys-740067-2024-10-17-09-26-31_ophys.nwb: 8 issues
+2026-12-13 06:35:56,306 [    INFO] [81/140] sub-740067/sub-740067_ses-multiplane-ophys-740067-2024-10-15-09-09-41_ophys.nwb: 8 issues
+2026-12-13 06:35:57,023 [    INFO] [82/140] sub-740067/sub-740067_ses-multiplane-ophys-740067-2024-10-24-09-52-12_ophys.nwb: 8 issues
+2026-12-13 06:35:58,610 [    INFO] [83/140] sub-740067/sub-740067_ses-multiplane-ophys-740067-2024-09-20-09-21-49_ophys.nwb: 8 issues
+2026-12-13 06:36:38,710 [    INFO] [84/140] sub-740067/sub-740067_ses-multiplane-ophys-740067-2024-10-03-09-14-54_ophys.nwb: 8 issues
+2026-12-13 06:36:39,590 [    INFO] [85/140] sub-745909/sub-745909_ses-multiplane-ophys-745909-2024-11-22-09-17-33_ophys.nwb: 8 issues
+2026-12-13 06:36:40,574 [    INFO] [86/140] sub-745909/sub-745909_ses-multiplane-ophys-745909-2024-11-11-09-09-06_ophys.nwb: 8 issues
+2026-12-13 06:36:55,422 [    INFO] [87/140] sub-745909/sub-745909_ses-multiplane-ophys-745909-2024-12-04-09-42-47_ophys.nwb: 8 issues
+2026-12-13 06:37:09,241 [    INFO] [88/140] sub-745909/sub-745909_ses-multiplane-ophys-745909-2024-12-06-09-01-16_ophys.nwb: 8 issues
+2026-12-13 06:37:09,423 [    INFO] [89/140] sub-745909/sub-745909_ses-multiplane-ophys-745909-2024-11-20-09-21-27_ophys.nwb: 8 issues
+2026-12-13 06:37:09,515 [    INFO] [90/140] sub-745909/sub-745909_ses-multiplane-ophys-745909-2024-11-15-09-07-46_ophys.nwb: 8 issues
+2026-12-13 06:37:10,926 [    INFO] [91/140] sub-745909/sub-745909_ses-multiplane-ophys-745909-2024-12-19-09-15-51_ophys.nwb: 8 issues
+2026-12-13 06:37:46,165 [    INFO] [92/140] sub-749013/sub-749013_ses-multiplane-ophys-749013-2024-11-25-11-57-12_ophys.nwb: 8 issues
+2026-12-13 06:37:48,041 [    INFO] [93/140] sub-745909/sub-745909_ses-multiplane-ophys-745909-2024-11-04-09-11-18_ophys.nwb: 8 issues
+2026-12-13 06:37:50,935 [    INFO] [94/140] sub-745909/sub-745909_ses-multiplane-ophys-745909-2024-12-12-09-17-17_ophys.nwb: 8 issues
+2026-12-13 06:37:52,963 [    INFO] [95/140] sub-749013/sub-749013_ses-multiplane-ophys-749013-2024-11-13-14-42-09_ophys.nwb: 8 issues
+2026-12-13 06:38:16,063 [    INFO] [96/140] sub-749013/sub-749013_ses-multiplane-ophys-749013-2024-11-21-14-13-57_ophys.nwb: 8 issues
+2026-12-13 06:38:18,564 [    INFO] [97/140] sub-749013/sub-749013_ses-multiplane-ophys-749013-2024-11-15-14-29-34_ophys.nwb: 8 issues
+2026-12-13 06:38:22,971 [    INFO] [98/140] sub-749013/sub-749013_ses-multiplane-ophys-749013-2024-12-02-13-52-25_ophys.nwb: 8 issues
+2026-12-13 06:38:23,660 [    INFO] [99/140] sub-749013/sub-749013_ses-multiplane-ophys-749013-2024-12-04-14-32-23_ophys.nwb: 8 issues
+2026-12-13 06:38:54,245 [    INFO] [100/140] sub-749013/sub-749013_ses-multiplane-ophys-749013-2024-11-19-12-20-43_ophys.nwb: 8 issues
+2026-12-13 06:39:00,638 [    INFO] [101/140] sub-749013/sub-749013_ses-multiplane-ophys-749013-2024-12-06-13-34-33_ophys.nwb: 8 issues
+2026-12-13 06:39:01,862 [    INFO] [102/140] sub-740066/sub-740066_ses-multiplane-ophys-740066-2024-09-26-09-13-55_ophys.nwb: 8 issues
+2026-12-13 06:39:03,146 [    INFO] [103/140] sub-749013/sub-749013_ses-multiplane-ophys-749013-2024-11-27-11-56-16_ophys.nwb: 8 issues
+2026-12-13 06:39:13,127 [    INFO] [104/140] sub-740066/sub-740066_ses-multiplane-ophys-740066-2024-10-16-11-51-06_ophys.nwb: 8 issues
+2026-12-13 06:39:23,606 [    INFO] [105/140] sub-740066/sub-740066_ses-multiplane-ophys-740066-2024-10-23-12-08-15_ophys.nwb: 8 issues
+2026-12-13 06:39:24,785 [    INFO] [106/140] sub-784492/sub-784492_ses-multiplane-ophys-784492-2025-05-29-15-00-48_ophys.nwb: 8 issues
+2026-12-13 06:39:26,823 [    INFO] [107/140] sub-740066/sub-740066_ses-multiplane-ophys-740066-2024-10-14-08-42-28_ophys.nwb: 8 issues
+2026-12-13 06:39:27,523 [    INFO] [108/140] sub-784492/sub-784492_ses-multiplane-ophys-784492-2025-05-20-16-27-00_ophys.nwb: 8 issues
+2026-12-13 06:39:30,152 [    INFO] [109/140] sub-740066/sub-740066_ses-multiplane-ophys-740066-2024-11-01-09-07-34_ophys.nwb: 8 issues
+2026-12-13 06:39:35,265 [    INFO] [110/140] sub-784492/sub-784492_ses-multiplane-ophys-784492-2025-05-22-14-57-58_ophys.nwb: 8 issues
+2026-12-13 06:39:43,653 [    INFO] [111/140] sub-740066/sub-740066_ses-multiplane-ophys-740066-2024-10-30-09-20-54_ophys.nwb: 8 issues
+2026-12-13 06:39:44,573 [    INFO] [112/140] sub-784492/sub-784492_ses-multiplane-ophys-784492-2025-05-28-14-55-06_ophys.nwb: 8 issues
+2026-12-13 06:39:49,688 [    INFO] [113/140] sub-740066/sub-740066_ses-multiplane-ophys-740066-2024-10-11-09-08-12_ophys.nwb: 8 issues
+2026-12-13 06:39:51,035 [    INFO] [114/140] sub-784492/sub-784492_ses-multiplane-ophys-784492-2025-06-02-14-55-42_ophys.nwb: 8 issues
+2026-12-13 06:40:06,046 [    INFO] [115/140] sub-784492/sub-784492_ses-multiplane-ophys-784492-2025-06-03-12-22-10_ophys.nwb: 8 issues
+2026-12-13 06:40:13,324 [    INFO] [116/140] sub-784492/sub-784492_ses-multiplane-ophys-784492-2025-06-04-14-42-32_ophys.nwb: 8 issues
+2026-12-13 06:40:13,407 [    INFO] [117/140] sub-784492/sub-784492_ses-multiplane-ophys-784492-2025-05-23-14-40-58_ophys.nwb: 8 issues
+2026-12-13 06:40:13,607 [    INFO] [118/140] sub-784492/sub-784492_ses-multiplane-ophys-784492-2025-05-21-14-43-57_ophys.nwb: 8 issues
+2026-12-13 06:40:14,196 [    INFO] [119/140] sub-784492/sub-784492_ses-multiplane-ophys-784492-2025-05-27-16-21-42_ophys.nwb: 8 issues
+2026-12-13 06:40:18,105 [    INFO] [120/140] sub-784492/sub-784492_ses-multiplane-ophys-784492-2025-06-05-15-02-26_ophys.nwb: 8 issues
+2026-12-13 06:40:50,787 [    INFO] [121/140] sub-749011/sub-749011_ses-multiplane-ophys-749011-2024-12-09-14-54-16_ophys.nwb: 8 issues
+2026-12-13 06:40:52,424 [    INFO] [122/140] sub-749011/sub-749011_ses-multiplane-ophys-749011-2024-12-13-13-43-05_ophys.nwb: 8 issues
+2026-12-13 06:41:14,251 [    INFO] [123/140] sub-749011/sub-749011_ses-multiplane-ophys-749011-2024-12-03-11-51-19_ophys.nwb: 8 issues
+2026-12-13 06:41:17,078 [    INFO] [124/140] sub-749011/sub-749011_ses-multiplane-ophys-749011-2024-11-26-11-46-45_ophys.nwb: 8 issues
+2026-12-13 06:41:27,851 [    INFO] [125/140] sub-749011/sub-749011_ses-multiplane-ophys-749011-2024-12-05-14-01-30_ophys.nwb: 8 issues
+2026-12-13 06:41:28,147 [    INFO] [126/140] sub-749011/sub-749011_ses-multiplane-ophys-749011-2024-11-22-14-26-48_ophys.nwb: 8 issues
+2026-12-13 06:41:28,785 [    INFO] [127/140] sub-749011/sub-749011_ses-multiplane-ophys-749011-2024-12-17-11-55-57_ophys.nwb: 8 issues
+2026-12-13 06:41:32,198 [    INFO] [128/140] sub-749011/sub-749011_ses-multiplane-ophys-749011-2024-12-11-10-19-46_ophys.nwb: 8 issues
+2026-12-13 06:41:38,210 [    INFO] [129/140] sub-766757/sub-766757_ses-multiplane-ophys-766757-2025-02-14-15-07-47_ophys.nwb: 8 issues
+2026-12-13 06:41:38,746 [    INFO] [130/140] sub-766757/sub-766757_ses-multiplane-ophys-766757-2025-02-17-09-51-19_ophys.nwb: 8 issues
+2026-12-13 06:41:47,149 [    INFO] [131/140] sub-749011/sub-749011_ses-multiplane-ophys-749011-2024-12-19-15-29-08_ophys.nwb: 8 issues
+2026-12-13 06:41:49,480 [    INFO] [132/140] sub-766757/sub-766757_ses-multiplane-ophys-766757-2025-02-21-11-52-07_ophys.nwb: 8 issues
+2026-12-13 06:41:50,611 [    INFO] [133/140] sub-766757/sub-766757_ses-multiplane-ophys-766757-2025-02-10-09-55-39_ophys.nwb: 8 issues
+2026-12-13 06:41:50,654 [    INFO] [134/140] sub-766757/sub-766757_ses-multiplane-ophys-766757-2025-02-12-13-39-43_ophys.nwb: 8 issues
+2026-12-13 06:41:51,532 [    INFO] [135/140] sub-766757/sub-766757_ses-multiplane-ophys-766757-2025-02-11-12-23-06_ophys.nwb: 8 issues
+2026-12-13 06:41:53,016 [    INFO] [136/140] sub-766757/sub-766757_ses-multiplane-ophys-766757-2025-02-03-10-06-43_ophys.nwb: 8 issues
+2026-12-13 06:42:01,052 [    INFO] [137/140] sub-766757/sub-766757_ses-multiplane-ophys-766757-2025-02-05-14-14-02_ophys.nwb: 8 issues
+2026-12-13 06:42:11,228 [    INFO] [138/140] sub-766757/sub-766757_ses-multiplane-ophys-766757-2025-02-13-14-08-18_ophys.nwb: 8 issues
+2026-12-13 06:42:11,861 [    INFO] [139/140] sub-766757/sub-766757_ses-multiplane-ophys-766757-2025-02-18-11-52-59_ophys.nwb: 8 issues
+2026-12-13 06:42:28,987 [    INFO] [140/140] sub-766757/sub-766757_ses-multiplane-ophys-766757-2025-02-19-14-31-09_ophys.nwb: 8 issues
+2026-12-13 06:42:30,313 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1244
+By severity:
+  WARNING: 1104
+  INFO: 140
+By validator:
+  nwbinspector: 1104
+  dandi: 140
+By standard:
+  N/A: 1104
+  DANDI-LAYOUT: 140
+2026-12-13 06:42:30,315 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.28.19Z-4106.log
+2026-12-13 06:42:30,885 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.42.30Z-36568.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
